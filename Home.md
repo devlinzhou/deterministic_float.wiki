@@ -34,7 +34,7 @@ Welcome to the deterministic_float wiki!
     * $\mathbf{X}_{GFloat} = (-1)^\mathbf{sign} \times (\mathbf{fraction}) \times 2 ^{\mathbf{exponent} - 127}$
 
 
-###
+### Transcendental function
  * Sin、Cos ：Mathematica MiniMaxApproximation or use look-up table
  * ASin、ACos、Atan : Taylor expansion， https://www.wolframalpha.com/input?i=taylor+series+of++asin%28x%29+
  * InvSqrt、Sqrt ：Mathematica MiniMaxApproximation + Newton's method
