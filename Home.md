@@ -35,11 +35,11 @@ Welcome to the deterministic_float wiki!
 
 
 ### Transcendental function
- * Sin、Cos ：Mathematica MiniMaxApproximation or use look-up table
+ * Sin、Cos : Mathematica MiniMaxApproximation or use look-up table
  * ASin、ACos、Atan : Taylor expansion， https://www.wolframalpha.com/input?i=taylor+series+of++asin%28x%29+
- * InvSqrt、Sqrt ：Mathematica MiniMaxApproximation + Newton's method
+ * InvSqrt、Sqrt : Mathematica MiniMaxApproximation + Newton's method
  * Exp、Pow : convert to power of 2 to calculate
- * Log、Log10 ：convert to logarithm of 2 to calculate
+ * Log、Log10 : convert to logarithm of 2 to calculate
 
 ### BenchMark
  * 
