@@ -17,7 +17,7 @@ Welcome to the deterministic_float wiki!
     </table>
 
     * $\mathbf{X}_{IEEE754} = (-1)^\mathbf{sign} \times (1.\mathbf{fraction}) \times 2 ^{\mathbf{exponent} - 127}$
-* My GFloat
+* GFloat
   <table  >
     <tr>
         <th align="center" >sign</th>
