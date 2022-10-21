@@ -42,6 +42,7 @@ Welcome to the deterministic_float wiki!
  * InvSqrt、Sqrt : Mathematica MiniMaxApproximation + Newton's method
  * Exp、Pow : convert to power of 2 to calculate
  * Log、Log10 : convert to logarithm of 2 to calculate
+ * pow2、log2 ：scanforwardbit to get exponent of the number. and use MiniMaxApproximation to caculate [0.5~1.5] value
 
 ### BenchMark
  * 
